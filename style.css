@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  --background: #09090b;
+  --surface: #131317;
+  --surface-light: #1b1b21;
+  --white: #f5f5f7;
+  --silver: #b8b8c2;
+  --muted: #85858f;
+  --border: #303038;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+.header {
+  min-height: 105px;
+  padding: 25px 7%;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  text-decoration: none;
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.brand-name {
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 5px;
+}
+
+.brand-subtitle {
+  color: var(--silver);
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+.beta {
+  border: 1px solid var(--silver);
+  color: var(--silver);
+  padding: 9px 15px;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.container {
+  width: min(100% - 40px, 850px);
+  margin: auto;
+}
+
+.hero {
+  padding: 85px 0 55px;
+}
+
+.eyebrow,
+.section-number {
+  color: var(--silver);
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 10vw, 82px);
+  line-height: 1.08;
+  margin: 30px 0;
+  letter-spacing: -2px;
+}
+
+.description {
+  color: var(--silver);
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 570px;
+}
+
+.access-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 35px;
+  margin-bottom: 65px;
+}
+
+.access-card h2 {
+  font-size: 24px;
+  margin: 22px 0 12px;
+}
+
+.muted {
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.button {
+  width: 100%;
+  min-height: 58px;
+  margin-top: 15px;
+  border: 1px solid var(--silver);
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.primary {
+  background: var(--white);
+  color: #101014;
+}
+
+.primary:hover {
+  background: #d5d5dc;
+}
+
+.secondary {
+  background: transparent;
+  color: var(--white);
+}
+
+.secondary:hover {
+  background: var(--surface-light);
+}
+
+label {
+  display: block;
+  color: var(--silver);
+  font-size: 13px;
+  margin: 22px 0 9px;
+}
+
+input {
+  width: 100%;
+  padding: 17px;
+  background: #09090b;
+  border: 1px solid var(--border);
+  color: var(--white);
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--silver);
+}
+
+.features {
+  margin-bottom: 80px;
+}
+
+.features > .section-number {
+  margin-bottom: 22px;
+}
+
+.feature {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  padding: 25px 20px;
+  border: 1px solid var(--border);
+  margin-bottom: 12px;
+}
+
+.feature > span {
+  color: var(--silver);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.feature h3 {
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 35px 20px;
+  text-align: center;
+}
+
+footer span {
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+footer p {
+  color: var(--silver);
+  margin: 12px 0;
+  font-size: 12px;
+}
+
+footer small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 22px 20px;
+  }
+
+  .brand-name {
+    font-size: 19px;
+    letter-spacing: 3px;
+  }
+
+  .brand-subtitle {
+    letter-spacing: 3px;
+  }
+
+  .hero {
+    padding-top: 65px;
+  }
+
+  .hero h1 {
+    font-size: 52px;
+  }
+
+  .access-card {
+    padding: 25px 20px;
+  }
+
+  .feature {
+    padding: 22px 15px;
+  }
+}
