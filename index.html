@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090b">
+  <title>MOON VOICE DISTRIBUTION</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <a href="#" class="brand">
+    <span class="brand-name">MOON VOICE</span>
+    <span class="brand-subtitle">DISTRIBUTION</span>
+  </a>
+
+  <span class="beta">BETA</span>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <p class="eyebrow">MUSIC DISTRIBUTION PLATFORM</p>
+
+    <h1>Seu espaço.<br>Sua música.</h1>
+
+    <p class="description">
+      Uma plataforma dedicada a artistas independentes.
+      Organize seus lançamentos musicais em um só lugar.
+    </p>
+  </section>
+
+  <section class="access-card" id="homePanel">
+    <p class="section-number">01 / ACESSO</p>
+    <h2>Bem-vindo à MOON VOICE.</h2>
+    <p class="muted">
+      Entre na sua conta ou crie seu espaço de artista.
+    </p>
+
+    <button class="button primary" id="loginButton">
+      ENTRAR NA CONTA
+    </button>
+
+    <button class="button secondary" id="registerButton">
+      CRIAR CONTA DE ARTISTA
+    </button>
+  </section>
+
+  <section class="access-card hidden" id="loginPanel">
+    <p class="section-number">02 / LOGIN</p>
+    <h2>Acesse sua conta.</h2>
+
+    <form id="loginForm">
+      <label for="loginEmail">E-mail</label>
+      <input id="loginEmail" type="email" placeholder="seu@email.com" required>
+
+      <label for="loginPassword">Senha</label>
+      <input id="loginPassword" type="password" placeholder="Sua senha" required>
+
+      <button class="button primary" type="submit">ENTRAR</button>
+    </form>
+
+    <button class="button secondary backButton">VOLTAR</button>
+  </section>
+
+  <section class="access-card hidden" id="registerPanel">
+    <p class="section-number">03 / CADASTRO</p>
+    <h2>Crie seu espaço.</h2>
+    <p class="muted">
+      Preencha seus dados para iniciar seu cadastro de artista.
+    </p>
+
+    <form id="registerForm">
+      <label for="artistName">Nome artístico</label>
+      <input id="artistName" type="text" placeholder="Seu nome artístico" required>
+
+      <label for="artistEmail">E-mail</label>
+      <input id="artistEmail" type="email" placeholder="seu@email.com" required>
+
+      <label for="artistPassword">Senha</label>
+      <input id="artistPassword" type="password" minlength="8" placeholder="Mínimo de 8 caracteres" required>
+
+      <button class="button primary" type="submit">
+        ENVIAR CADASTRO
+      </button>
+    </form>
+
+    <button class="button secondary backButton">VOLTAR</button>
+  </section>
+
+  <section class="features">
+    <p class="section-number">04 / PLATAFORMA</p>
+
+    <article class="feature">
+      <span>01</span>
+      <div>
+        <h3>ARTISTAS</h3>
+        <p>Espaço individual para cada artista.</p>
+      </div>
+    </article>
+
+    <article class="feature">
+      <span>02</span>
+      <div>
+        <h3>LANÇAMENTOS</h3>
+        <p>Organização de novos lançamentos musicais.</p>
+      </div>
+    </article>
+
+    <article class="feature">
+      <span>03</span>
+      <div>
+        <h3>CATÁLOGO</h3>
+        <p>Gerenciamento das músicas cadastradas.</p>
+      </div>
+    </article>
+
+    <article class="feature">
+      <span>04</span>
+      <div>
+        <h3>DISTRIBUIÇÃO</h3>
+        <p>Acompanhamento do processo de distribuição.</p>
+      </div>
+    </article>
+  </section>
+
+</main>
+
+<footer>
+  <span>MOON VOICE DISTRIBUTION</span>
+  <p>Independent artists. One platform.</p>
+  <small>© 2026 MOON VOICE. Todos os direitos reservados.</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
